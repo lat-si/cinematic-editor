@@ -1,0 +1,21 @@
+{
+  "_help": "inspo: how much of each aspect to take from References/inspo (0 = all mine, 1 = all inspo; format is either/or at 0.5). overrides: exact values merged into style.json last (same shape). type/sound/notes: qualitative rules Claude reads from the contact sheets.",
+  "inspo": {
+    "format": 0,
+    "pacing": 0,
+    "look": 0,
+    "texture": 0,
+    "transitions": 0,
+    "audio": 0
+  },
+  "overrides": {},
+  "type": {
+    "titleFont": "Cormorant Garamond",
+    "titleWeight": 500,
+    "titleCase": "upper",
+    "titleTracking": 0.32,
+    "bodyFont": "Inter",
+    "subtitleFont": "Inter"
+  },
+  "notes": []
+}

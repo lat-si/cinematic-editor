@@ -1,0 +1,72 @@
+{
+  "generatedAt": "2026-11-23T13:44:43.782Z",
+  "sources": {
+    "mine": 0,
+    "inspo": 0
+  },
+  "blend": {
+    "format": 0,
+    "pacing": 0,
+    "look": 0,
+    "texture": 0,
+    "transitions": 0,
+    "audio": 0
+  },
+  "format": {
+    "aspect": "16:9",
+    "letterbox": 2.39,
+    "fps": 24
+  },
+  "pacing": {
+    "medianShot": 2.8,
+    "shortShot": 1.2,
+    "longShot": 5.5,
+    "firstShot": 4,
+    "acceleration": 1.3,
+    "beatSync": 0.6,
+    "accentSync": 0.5
+  },
+  "look": {
+    "blackPoint": 0.04,
+    "whitePoint": 0.93,
+    "midtone": 0.38,
+    "contrast": 0.62,
+    "saturation": 0.32,
+    "warmth": 0.05,
+    "shadowTint": [
+      -0.012,
+      0.004,
+      0.014
+    ],
+    "highlightTint": [
+      0.014,
+      0.004,
+      -0.014
+    ]
+  },
+  "texture": {
+    "grain": 0.35,
+    "vignette": 0.3,
+    "halation": 0.15,
+    "softness": 0
+  },
+  "transitions": {
+    "dipsPerMinute": 0.8,
+    "opensFromBlack": true,
+    "endsOnBlack": true
+  },
+  "audio": {
+    "lufs": -14,
+    "musicDuckDb": -12
+  },
+  "type": {
+    "titleFont": "Cormorant Garamond",
+    "titleWeight": 500,
+    "titleCase": "upper",
+    "titleTracking": 0.32,
+    "bodyFont": "Inter",
+    "subtitleFont": "Inter"
+  },
+  "sound": {},
+  "notes": []
+}
